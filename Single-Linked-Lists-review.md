@@ -113,5 +113,10 @@ Some solutions:
 
     - If these pointers meet at the same node then there is a loop. If pointers do not meet then linked list doesn’t have a loop 
 
+### iterating on 2 lists at once
+Common for problems like:
+- merging sorted lists
+- finding overlap or intersection on 2 lists
+
 ## Practice
 https://leetcode.com/tag/linked-list/

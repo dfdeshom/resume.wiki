@@ -90,7 +90,7 @@ B.next = tmp1
 ```
 
 ### reverse list
-Make every next pointer point to its predecessor. We need the prev pointer for this one
+Make every next pointer point to its predecessor. We need the prev pointer for this one. Example
 
 ```python
 prev = None
@@ -104,19 +104,25 @@ while curr:
    curr = curr.next
 return prev
 ```
+Also useful for problems involving deleting kth last of every k element. Use first pointer to point to head at the beginning, second one to point to kth element. Loop and move both pointers until second one reaches the end. The prev pointer will thus be (k+1) away from the end of the list
+
 ### find a cycle in a linked list
 Some solutions:
 - walk and hash every node's address. If a node address is in the dict, there is a cycle
+
 - mark each node as visited. This requires  a change in the Node class
+
 - use Floyd's cycle algorithm: Traverse linked list using two pointers. 
    - Move one pointer(slow_p) by one and another pointer(fast_p) by two. 
 
     - If these pointers meet at the same node then there is a loop. If pointers do not meet then linked list doesn’t have a loop 
 
+Similar problems: find if 2 lists overlap
+
+
 ### iterating on 2 lists at once
-Common for problems like:
-- merging sorted lists
-- finding overlap or intersection on 2 lists
+Common for problems like merging sorted lists
+
 
 ## Practice
 https://leetcode.com/tag/linked-list/
